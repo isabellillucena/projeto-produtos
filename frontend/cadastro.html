@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastrar Livro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Cadastrar Livro</h1>
+    <nav>
+      <a href="index.html">Ver Livros</a>
+    </nav>
+  </header>
+  <main>
+    <form id="form-livro">
+      <label>Título:<input type="text" name="titulo" required></label>
+      <label>Autor:<input type="text" name="autor" required></label>
+      <label>Gênero:<input type="text" name="genero" required></label>
+      <label>Ano de Publicação:<input type="number" name="ano_publicacao" required min="1000" max="2100"></label>
+      <label>Preço (R$):<input type="number" name="preco" required step="0.01" min="0"></label>
+      <button type="submit">Cadastrar</button>
+    </form>
+    <div id="mensagem"></div>
+  </main>
+  <script src="cadastro.js"></script>
+</body>
+</html>

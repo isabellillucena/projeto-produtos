@@ -1,0 +1,29 @@
+# Node
+node_modules/
+.env
+*.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# VSCode
+.vscode/
+
+# Database
+*.sqlite
+*.db
+*.sql
+
+# Others
+backend/.env
+backend/.env.*
+backend/*.log
+backend/*.tmp
